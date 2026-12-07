@@ -52,7 +52,7 @@
 
 .nb-reader-name {
   overflow: hidden;
-  color: #e891ad;
+  color: var(--reading-accent, #e891ad);
   font-size: 0.78rem;
   font-weight: 600;
   white-space: nowrap;
@@ -92,8 +92,8 @@
 }
 
 .nb-reader-tools button[aria-pressed="true"] {
-  border-color: rgba(232, 145, 173, 0.45);
-  background: rgba(232, 145, 173, 0.14);
+  border-color: rgba(var(--reading-rgb, 232, 145, 173), 0.45);
+  background: rgba(var(--reading-rgb, 232, 145, 173), 0.14);
   color: #f3c3d3;
 }
 
@@ -136,8 +136,8 @@
 }
 
 .nb-reader-text span.hit {
-  background: rgba(232, 145, 173, 0.32);
-  box-shadow: 0 2px 0 #e891ad;
+  background: rgba(var(--reading-rgb, 232, 145, 173), 0.32);
+  box-shadow: 0 2px 0 var(--reading-accent, #e891ad);
 }
 
 .nb-reader-wait {
@@ -253,11 +253,11 @@
 }
 
 .nb-reader-log li.current {
-  background: rgba(232, 145, 173, 0.12);
+  background: rgba(var(--reading-rgb, 232, 145, 173), 0.12);
 }
 
 .nb-reader-log li b {
-  color: #e891ad;
+  color: var(--reading-accent, #e891ad);
   font-size: 0.7rem;
 }
 
@@ -349,7 +349,7 @@
 
 .nb-save:hover,
 .nb-save.saved {
-  border-color: #e891ad;
+  border-color: var(--reading-accent, #e891ad);
   color: #f3c3d3;
 }
 

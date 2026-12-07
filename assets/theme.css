@@ -181,6 +181,70 @@
   --grain-blend: multiply;
 }
 
+/* --- staging site (assets/staging.js): the same page in green --- */
+
+:root[data-site="staging"] {
+  --reading-accent: #5fd98a;
+  --reading-rgb: 95, 217, 138;
+  --paper: #08110b;
+  --pink: #08110b;
+  --cream: #0d1811;
+  --panel: #0b150e;
+  --panel-soft: #111f16;
+  --surface: #17291d;
+  --surface-hover: #1e3425;
+  --surface-press: #26402e;
+  --line: #1f3326;
+  --line-strong: #31503b;
+  --accent: #5fd98a;
+  --accent-soft: rgba(95, 217, 138, 0.14);
+  --on-accent: #06150b;
+  --primary: #5fd98a;
+  --on-primary: #06150b;
+  --stage: #09130c;
+  --stage-deep: #050c07;
+  --stage-panel: rgba(17, 31, 22, 0.9);
+  --stage-surface: #17291d;
+  --stage-surface-hover: #213a29;
+  --stage-line: #28412f;
+  --scene-glow: rgba(95, 217, 138, 0.12);
+}
+
+:root[data-site="staging"][data-theme="light"] {
+  --paper: #f3fbf5;
+  --pink: #f3fbf5;
+  --cream: #e9f6ed;
+  --panel: #f3fbf5;
+  --panel-soft: #e4f3e9;
+  --surface: #d8ecdf;
+  --surface-hover: #cde5d6;
+  --surface-press: #c2decc;
+  --line: #cbe3d3;
+  --line-strong: #a9cdb6;
+  --accent: #1d7a43;
+  --accent-soft: rgba(29, 122, 67, 0.12);
+  --on-accent: #ffffff;
+  --primary: #1d7a43;
+  --on-primary: #ffffff;
+  --stage: #ebf7ef;
+  --stage-deep: #ddefe3;
+  --stage-panel: rgba(243, 251, 245, 0.94);
+  --stage-surface: #f8fdf9;
+  --stage-surface-hover: #e9f6ed;
+  --stage-line: #cbe3d3;
+  --scene-glow: rgba(29, 122, 67, 0.1);
+}
+
+/* "staging noberu" is wide for the phone header: smaller, and two lines if needed. */
+@media (max-width: 760px) {
+  :root[data-site="staging"] .wordmark .wordmark-name {
+    white-space: normal;
+    font-size: 0.8rem;
+    line-height: 1.05;
+    text-align: left;
+  }
+}
+
 body {
   font-family: var(--mono);
   font-size: 14px;

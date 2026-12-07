@@ -5,6 +5,8 @@
   <!-- noberu runtime hooks (volume, sharp pixels): before any engine code (assets/runtime.js) -->
   <script src="assets/runtime.js?v=20261019c"></script>
   <meta charset="utf-8" />
+  <!-- Name and green colours on the staging site only. -->
+  <script src="assets/staging.js?v=20261207"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <!-- Installable app: the manifest for Android/desktop, the apple-* tags for
        iOS "Add to Home Screen", which ignores most of the manifest. -->
@@ -1402,12 +1404,12 @@
 
   </style>
 
-  <link rel="stylesheet" href="assets/theme.css?v=20261022a">
+  <link rel="stylesheet" href="assets/theme.css?v=20261207">
   <link rel="stylesheet" href="assets/mobile.css?v=20261022a">
   <link rel="stylesheet" href="assets/settings.css?v=20261020a">
   <link rel="stylesheet" href="assets/shelf.css?v=20261020e">
   <link rel="stylesheet" href="assets/menu.css?v=20261023a">
-  <link rel="stylesheet" href="assets/text.css?v=20261020b">
+  <link rel="stylesheet" href="assets/text.css?v=20261207">
   <link rel="stylesheet" href="assets/dock.css?v=20261020f">
   <link rel="stylesheet" href="assets/beatrice.css?v=20261025a">
 
@@ -5829,7 +5831,10 @@
       else delete document.documentElement.dataset.theme;
       // The browser's own bars (Safari's status bar area) take this colour.
       const bar = document.querySelector('meta[name="theme-color"]');
-      if (bar) bar.content = theme === "light" ? "#ffffff" : "#0b0c0d";
+      if (bar) {
+        const dark = document.documentElement.dataset.site === "staging" ? "#08110b" : "#0b0c0d";
+        bar.content = theme === "light" ? "#ffffff" : dark;
+      }
       themeButton.setAttribute("aria-label",
         theme === "light" ? "switch to dark mode" : "switch to light mode");
       try {
