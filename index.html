@@ -1404,7 +1404,7 @@
 
   </style>
 
-  <link rel="stylesheet" href="assets/theme.css?v=20261207">
+  <link rel="stylesheet" href="assets/theme.css?v=20261207b">
   <link rel="stylesheet" href="assets/mobile.css?v=20261022a">
   <link rel="stylesheet" href="assets/settings.css?v=20261020a">
   <link rel="stylesheet" href="assets/shelf.css?v=20261020e">
@@ -5831,10 +5831,7 @@
       else delete document.documentElement.dataset.theme;
       // The browser's own bars (Safari's status bar area) take this colour.
       const bar = document.querySelector('meta[name="theme-color"]');
-      if (bar) {
-        const dark = document.documentElement.dataset.site === "staging" ? "#08110b" : "#0b0c0d";
-        bar.content = theme === "light" ? "#ffffff" : dark;
-      }
+      if (bar) bar.content = theme === "light" ? "#ffffff" : "#0b0c0d";
       themeButton.setAttribute("aria-label",
         theme === "light" ? "switch to dark mode" : "switch to light mode");
       try {
