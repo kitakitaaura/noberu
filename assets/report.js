@@ -92,7 +92,7 @@
             <summary>what gets included</summary>
             <pre data-r="preview">...</pre>
           </details>
-          <p class="control-note">Nothing is sent from here. GitHub opens with this filled in, and you post it there. No GitHub account? Copy it and send it to <b>farisnyanyann</b> on Discord.</p>
+          <p class="control-note">Nothing is sent from here. GitHub opens with this filled in, and you post it there. No GitHub account? Copy it and send it to <b>farisnyannyann</b> on Discord.</p>
         </div>
         <div class="library-foot report-foot">
           <span data-r="status" role="status"></span>

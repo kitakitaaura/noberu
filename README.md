@@ -9,7 +9,7 @@ WebAssembly, inside your browser.
 
 **noberu is still in development, and it at a very underdeveloped state. Please back up saves, don't use it for anything you consider "important", and please report bugs.**
 
-Questions (not for issues - just file an issue on GitHub)? DM me on Discord - farisnyanyann
+Questions (not for issues - just file an issue on GitHub)? DM me on Discord - farisnyannyann
 
 **noberu does not host or distribute games.** You use a copy you own. The one
 exception is the demo, *Narcissu*, a freeware title whose authors allow
